@@ -1,0 +1,221 @@
+{
+  "capture_path": "/home/rook/.local/share/opencode/tool-output/tool_253560e2f001T8LXjcNZVl54E8",
+  "capture_sha256": "4e39296032710646bbc2be32cd0062fe6f6a0070b4f7dd0aeb5c210dc1fd44a9",
+  "capture_kind": "page-inspection",
+  "source_evidence_id": "ev_03e1ea0c3d8b59d33556e32113cb72ee70c85d136b12c43fc38ecaae111e9fe1",
+  "capture_completeness": {
+    "status": "policy_filtered",
+    "conditions": [
+      "attach_limited",
+      "policy_filtered"
+    ],
+    "policy_filtered_sections": [
+      "metadata",
+      "resources",
+      "scripts",
+      "workers"
+    ],
+    "attach_limited_sections": [
+      "console_events",
+      "metadata",
+      "network_requests",
+      "websocket_connections",
+      "websocket_frames"
+    ],
+    "truncated_sections": [],
+    "unavailable_sections": [],
+    "excluded": [
+      {
+        "section": "metadata",
+        "reason": "disallowed_origin",
+        "count": 6
+      },
+      {
+        "section": "resources",
+        "reason": "disallowed_origin",
+        "count": 6
+      },
+      {
+        "section": "scripts",
+        "reason": "disallowed_origin",
+        "count": 2
+      },
+      {
+        "section": "scripts",
+        "reason": "unattributed_origin",
+        "count": 22
+      },
+      {
+        "section": "scripts",
+        "reason": "unsupported_url",
+        "count": 3
+      },
+      {
+        "section": "workers",
+        "reason": "out_of_target_scope",
+        "count": 2
+      }
+    ],
+    "dropped_events": {
+      "scripts": 0,
+      "network_requests": 0,
+      "console_events": 0,
+      "websocket_connections": 0,
+      "websocket_frames": 0,
+      "webmcp_tools": 0,
+      "timeline_events": 0,
+      "total": 0
+    }
+  },
+  "output_directory": "/home/rook/TGZ/RAMMB/rea-analysis/web-scripts",
+  "analysis_input": {
+    "input_path": "/home/rook/TGZ/RAMMB/rea-analysis/web-scripts/files",
+    "format": "directory"
+  },
+  "scripts": [
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_2c9d153dfc85080d67c343ffeeb3c3612786b45a0d495d96419e841b19c6c9ca",
+        "frame_id": "5B2FC8FC2EAA29AAB65F2A6F2E3762D7",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://rammb.cira.colostate.edu/templates/gifshot/gifshot.min.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/7aae89963115bd1e0412670593a0f4b829525ddcb3a9b46caba5aba2a11a80fd/templates/gifshot/gifshot.min.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "fedec6b732d47e1dc2adea865fa75391cbcaedab5b397f42c24ca58a0bbb90de",
+        "bytes": 26669,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_6c26105e71f83577a36a9e85b250d5a0fe2e54d115003046925002f9aa30ffa2",
+        "frame_id": "5B2FC8FC2EAA29AAB65F2A6F2E3762D7",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://rammb.cira.colostate.edu/ramsdis/online/loop.asp",
+      "content": {
+        "state": "exported",
+        "relative_path": "isolated/source-2-9c76ab60f5cbf1db21e800619e4f97f6d6e1b869986d0344217348cbeb8ea8c1.js",
+        "layout": "isolated",
+        "layout_reason": "URL path is not an ordinary portable JavaScript module path.",
+        "sha256": "e01f96f47a4c1ee7efa20fd48e06e91b7bb396c4bf184decd47773562f9111dd",
+        "bytes": 158,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_92532c1cc16a8240dd8a73c8d812d247a33bf517860e018701e447a3c27d7168",
+        "frame_id": "5B2FC8FC2EAA29AAB65F2A6F2E3762D7",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://rammb.cira.colostate.edu/ramsdis/online/loop.asp",
+      "content": {
+        "state": "exported",
+        "relative_path": "isolated/source-3-f404d15b226a02d66b055f026a4c643343f95157bbbe8acb809e06e6f43edfa7.js",
+        "layout": "isolated",
+        "layout_reason": "URL path is not an ordinary portable JavaScript module path.",
+        "sha256": "6dbfc4b9c7f1176f85465058197d7b5935443974f5987fb7da8f03ab09ee8ebf",
+        "bytes": 945,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_b20fbebbd03ea9f25c76f4d32f35e221b8d5a6234b87378a881d31c5bea98884",
+        "frame_id": "5B2FC8FC2EAA29AAB65F2A6F2E3762D7",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://rammb.cira.colostate.edu/templates/jquery_touch-punch/jquery.ui.touch-punch.min.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/7aae89963115bd1e0412670593a0f4b829525ddcb3a9b46caba5aba2a11a80fd/templates/jquery_touch-punch/jquery.ui.touch-punch.min.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "000854d782781aff1b16ea5451c1da3d07efadd35ab911ccb7e4b851571a25bd",
+        "bytes": 1291,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_c7f7cfe6e2679f3eb1587e56487ebcd0ec9ed461a5263c8aedf3f7ad863a3632",
+        "frame_id": "5B2FC8FC2EAA29AAB65F2A6F2E3762D7",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://rammb.cira.colostate.edu/ramsdis/online/loop.asp",
+      "content": {
+        "state": "exported",
+        "relative_path": "isolated/source-5-3575dc7ceedce3094301caaceb4100d6e817621872782ee14c81f480b9adddb7.js",
+        "layout": "isolated",
+        "layout_reason": "URL path is not an ordinary portable JavaScript module path.",
+        "sha256": "4c7caadcc9d07bd36949c94c88195568fdd9fafa97c89bae367a6fecaf28d4e1",
+        "bytes": 2363,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_d6ebd083d3e494415e9db132f925dca9ba1c9053ebc7d4ebfc3eab2cc7177838",
+        "frame_id": "5B2FC8FC2EAA29AAB65F2A6F2E3762D7",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://rammb.cira.colostate.edu/templates/javascript/x.js?202007161705",
+      "content": {
+        "state": "exported",
+        "relative_path": "isolated/source-6-dfcd1a90343581314e1a25c8fd90323ba5938caf5f64f499100c7ef1f71382be.js",
+        "layout": "isolated",
+        "layout_reason": "URL query, fragment, or credentials cannot select a canonical local module.",
+        "sha256": "38dd6e55feef99b7381ede5ba25e3ccb91d2bdb2f00823a63540739823bb2c60",
+        "bytes": 13059,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    }
+  ],
+  "limitations": [
+    "Observation starts when REA attaches; prior network and console activity is unavailable.",
+    "Raw network headers, bodies, cookies, storage values, console objects, and WebSocket payloads are never retained; explicitly requested primitive console text is retained verbatim, while payload captures retain value-free shapes.",
+    "Source maps are reported only as declarative URLs and are not fetched.",
+    "URL-less scripts and console events without an allowed source URL are excluded because their origin cannot be proven.",
+    "CDP discovery omitted the target attachment state; attached is reported as unknown.",
+    "Only script bytes retained in this capture are exported. Sources are not refetched or executed, and a response or Debugger source does not prove execution.",
+    "Ordinary unambiguous URL paths preserve relative module layouts by origin, including case-distinct spellings. Query variants, exact path collisions, file/directory prefixes, inline sources, and unrepresentable paths are isolated. A case-distinct pair is isolated only when the destination filesystem cannot store both spellings; the record names that pair. Browser module relationships of isolated paths remain unknown.",
+    "Local JavaScript analysis does not implement browser import maps, root-relative URL resolution, remote URL loading, or browser runtime behavior. It may strip import queries and fragments; isolated variants are not canonical targets.",
+    "Source-map declarations are retained as metadata. No source maps or missing dependencies are fetched or reconstructed.",
+    "Scenario response bytes preserve the output of Playwright's Response.body() API; any source-body provenance caveat from the capture is retained in this manifest. Debugger sources are the exposed text encoded as UTF-8. Redacted bytes are exported exactly as retained, and may no longer parse as JavaScript."
+  ]
+}
